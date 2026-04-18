@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="service.cec.activate.source"
+    name="CEC Activate Source" version="1.0.0" provider-name="eusi">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Kodi service addon that sends CEC Active Source when Kodi becomes active again.</summary>
+    <description lang="en_GB">Switches your TV or AVR back to the Kodi input when playback starts, the screensaver is dismissed, or the display wakes.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+  </extension>
+</addon>
